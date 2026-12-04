@@ -1,0 +1,6 @@
+server/.token
+server/logs/
+template/apps.json
+server/bridge.config.json
+__pycache__/
+*.pyc

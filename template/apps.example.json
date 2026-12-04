@@ -1,0 +1,5 @@
+[
+  {"name":"로컬 화면","icon":"▣","url":"http://127.0.0.1:3000","kind":"web"},
+  {"name":"폴더 안내","icon":"□","url":"/offline.html","kind":"page"},
+  {"name":"AI에게 묻기","icon":"✦","url":"#ask","kind":"ask"}
+]
