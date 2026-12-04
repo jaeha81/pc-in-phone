@@ -2,14 +2,14 @@
 
 **내 PC를 폰 안으로** · [English](#english) · [한국어](#한국어)
 
-[![YouTube](https://img.shields.io/badge/YouTube-Watch%20the%20video-red?logo=youtube)]({{VIDEO_URL}})
-[![Channel](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube)]({{CHANNEL_URL}})
+[![YouTube](https://img.shields.io/badge/YouTube-Watch%20the%20video-red?logo=youtube)](https://youtu.be/pIkC3Vu9YqI)
+[![Channel](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube)](https://www.youtube.com/@jaeha-x2f)
 ![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)
 ![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-black)
 
 > Tell Claude Code or Codex **"Use the pc-in-phone skill to put my PC in my phone"** — the AI looks around your PC, finds the dev screens and AI tools you already run, and builds **your own phone home-screen app** for them. Private, over Tailscale. No app store, no cloud server, no new dependencies.
 
-🎬 **Full walkthrough video:** {{VIDEO_URL}}
+🎬 **Full walkthrough video:** https://youtu.be/pIkC3Vu9YqI
 
 ---
 
@@ -35,7 +35,7 @@ AI coding agents are powerful, but they chain you to your desk: waiting approval
 ### About the author
 Hi, I'm **JH** — not a professional developer. I build and run a one-person company with an **AI agent team** (Claude Code, Codex and more): dashboards, automation, YouTube production, all orchestrated from one PC and controlled from my phone. On my channel I share real, working AI systems — what worked, what broke, and how to copy it.
 
-▶ **Watch & subscribe:** {{CHANNEL_URL}} (Korean with English subtitles)
+▶ **Watch & subscribe:** https://www.youtube.com/@jaeha-x2f (Korean with English subtitles)
 
 ---
 
@@ -66,7 +66,7 @@ Hi, I'm **JH** — not a professional developer. I build and run a one-person co
 위젯(숫자 자동 갱신)·테마·알림 배지·실제로 겪은 실수와 해결법은 전자책에 정리했습니다 → https://kmong.com/gig/837656
 
 ### 만든 사람
-비개발자 1인 운영자 **JH**입니다. AI 에이전트 팀(클로드 코드·코덱스 등)으로 대시보드·자동화·유튜브 제작까지 PC 한 대에서 돌리고 폰으로 지휘합니다. 실제로 돌아가는 AI 시스템을 유튜브에서 그대로 공개합니다 → {{CHANNEL_URL}}
+비개발자 1인 운영자 **JH**입니다. AI 에이전트 팀(클로드 코드·코덱스 등)으로 대시보드·자동화·유튜브 제작까지 PC 한 대에서 돌리고 폰으로 지휘합니다. 실제로 돌아가는 AI 시스템을 유튜브에서 그대로 공개합니다 → https://www.youtube.com/@jaeha-x2f
 
 ---
 
